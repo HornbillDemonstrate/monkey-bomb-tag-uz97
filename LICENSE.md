@@ -1,4 +1,4 @@
-#  
+#  Mejor plants vs brainrots script es el mejor plants vs brainrots script con anti-prohibición y auto-recolección. Seguro, confiable y optimizado para el máximo rendimiento.
 
 
 
